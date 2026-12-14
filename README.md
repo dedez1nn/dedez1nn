@@ -1,21 +1,24 @@
-# Hi 👋, I'm André Luis
+# Olá, eu sou o André Luis 👋
 
-### Desenvolvedor Python — bots assíncronos, APIs REST e automação resiliente em produção
+### Desenvolvedor backend em Python: APIs, automação e integrações
 
-- 🔭 No momento, construindo bots e APIs backend em Python/FastAPI, com foco em resiliência (scraping anti-bot, fallback entre provedores) e boas práticas de deploy (Docker, CI, testes)
-- 📄 Currículo: **[link](https://drive.proton.me/urls/WP42T48NMR#wSlfnmHRMs2O)**
+Estudante de Sistemas de Informação na Universidade de Franca, **em busca de estágio em desenvolvimento**. Gosto de resolver problemas reais, como consultar notas fiscais, organizar a caixa de e-mail e acompanhar jogos ao vivo.
 
-### Projetos em destaque
+📫 [LinkedIn](https://www.linkedin.com/in/andreinocencio) · [E-mail](mailto:andregg128@pm.me) · [Portfólio](https://dedez1nn.github.io/) · [Currículo](https://drive.proton.me/urls/TA7WZ8X44C#kcNWch7kFe9E)
 
-- **[telegram_jarvis](https://github.com/dedez1nn/telegram_jarvis)** — bot de Telegram multi-serviço: tabela do Brasileirão em tempo real, agregador de preços entre lojas (com bypass de anti-bot) e controle de gastos com juros compostos.
-- **[fenrir-bot-code](https://github.com/dedez1nn/fenrir-bot-code)** — stack completa de Discord (bot + API administrativa em FastAPI + PostgreSQL): economia, guilds, moderação e pagamento premium via Mercado Pago.
-- **[API_gestordocs](https://github.com/dedez1nn/API_gestordocs)** — API em FastAPI + SQLAlchemy + PostgreSQL para gestão de documentos e automação de e-mails.
-- **[copa-bot](https://github.com/dedez1nn/copa-bot)** — bot de Discord que acompanha a Copa do Mundo 2026 ao vivo via API oficial da FIFA, com geração de imagens de chaveamento e artilharia.
+## Projetos em destaque
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/dedez1nn" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="dedez1nn" height="30" width="40" /></a>
+| Projeto | O que faz | Tecnologias |
+|---|---|---|
+| [fenrir-bot-code](https://github.com/dedez1nn/fenrir-bot-code) | Bot de Discord com API administrativa: economia, guildas, moderação e pagamento premium via Mercado Pago | Python, FastAPI, PostgreSQL, Docker |
+| [nfse-consulta](https://github.com/dedez1nn/nfse-consulta) | Baixa NFS-e do Sistema Nacional para uma lista de CNPJs e exporta as notas do mês, com interface web local | Python |
+| [apolo-ai](https://github.com/dedez1nn/apolo-ai) | Triador pessoal de e-mails: reduz o ruído com regras determinísticas e enfileira o restante para revisão | Python, IMAP |
+| [copa-bot](https://github.com/dedez1nn/copa-bot) | Acompanha a Copa do Mundo 2026 ao vivo no Discord e gera imagens do chaveamento | Python, discord.py, Pillow |
+| [API_gestordocs](https://github.com/dedez1nn/API_gestordocs) | API para gestão de documentos e envio automatizado de e-mails | FastAPI, SQLAlchemy, PostgreSQL |
+| [gta6-spoiler-shield](https://github.com/dedez1nn/gta6-spoiler-shield) | Extensão que esconde spoilers de GTA 6 no feed das redes sociais | JavaScript, Manifest V3 |
+
+## Tecnologias
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,docker,linux,git,js" alt="Python, FastAPI, PostgreSQL, Docker, Linux, Git e JavaScript" />
 </p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/css3" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/docker" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=docker" alt="docker" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/html5" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/linux" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mongodb" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nodejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postgresql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postgres" alt="postgresql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a></p>
